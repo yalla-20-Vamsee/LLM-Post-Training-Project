@@ -1,0 +1,28 @@
+# Experiment 3 uses the approved Experiment 2 core training settings.
+# Seed and adapter output are supplied per run so the three runs remain independent.
+model: "models/Qwen2.5-0.5B"
+data: "data/experiment3/split/mlx"
+
+train: true
+fine_tune_type: "lora"
+optimizer: "adam"
+optimizer_config:
+  adam: {}
+
+mask_prompt: true
+num_layers: 16
+batch_size: 1
+iters: 300
+learning_rate: 1.0e-5
+val_batches: -1
+steps_per_report: 10
+steps_per_eval: 50
+save_every: 100
+
+lora_parameters:
+  rank: 8
+  scale: 20.0
+  dropout: 0.0
+
+max_seq_length: 2048
+trust_remote_code: false

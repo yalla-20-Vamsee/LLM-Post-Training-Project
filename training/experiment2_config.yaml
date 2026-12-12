@@ -1,0 +1,24 @@
+# Experiment 2: LoRA fine-tuning configuration
+
+model: "models/Qwen2.5-0.5B"
+data: "data/mlx_experiment2"
+
+fine_tune_type: "lora"
+optimizer: "adam"
+
+mask_prompt: true
+
+num_layers: 16
+batch_size: 1
+iters: 300
+
+learning_rate: 1.0e-5
+
+val_batches: -1
+steps_per_report: 10
+steps_per_eval: 50
+
+adapter_path: "adapters/experiment2_lora"
+save_every: 100
+
+seed: 42

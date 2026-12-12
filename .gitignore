@@ -1,0 +1,83 @@
+# Python environments, bytecode, and test/tool caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# macOS and editor metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+
+# Environment files, credentials, and local authentication state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+credentials.json
+secrets.*
+.aws/
+.ssh/
+
+# Downloaded model weights, tokenizers, and MLX/LoRA artifacts
+/models/
+/adapters/
+**/*.safetensors
+**/*.gguf
+**/*.ckpt
+**/*.pt
+**/*.pth
+**/*.bin
+**/*.npz
+**/*.mlx
+**/checkpoints/
+
+# Local datasets, prepared splits, drafts, manifests, and private review records
+/data/
+**/*review_progress*.csv
+**/*review_ledger*.*
+**/*reviewer*_scores*.csv
+**/*reviewer*template*.csv
+**/*adjudication*.csv
+**/*approval_log*.csv
+**/*freeze_approval*.json
+**/*split_authorization*.json
+
+# Generated evaluation prompts, responses, score sheets, and protected test material
+/evaluation/*baseline*.jsonl
+/evaluation/*lora*results*.jsonl
+/evaluation/*unified*.jsonl
+/evaluation/*scores*.csv
+/evaluation/*comparison*.csv
+/evaluation/test_questions.json
+/evaluation/baseline_results.md
+/evaluation/experiment2_unified_audit.md
+/evaluation/experiment2_unified_comparison.md
+/evaluation/create_lora_scores.py
+/evaluation/fill_baseline_scores.py
+/evaluation/experiment3_secondary_prompts.jsonl
+/evaluation/experiment3_primary_testset*
+/evaluation/experiment3_review_package.md
+/evaluation/experiment3_consolidated_review_report.md
+
+# Logs and generated training/evaluation outputs
+*.log
+logs/
+outputs/
+mlx_artifacts/
+*.tmp
+*.swp
